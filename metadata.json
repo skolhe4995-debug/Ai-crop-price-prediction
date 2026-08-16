@@ -1,0 +1,6 @@
+{
+  "name": "KrishiMulya AI - Crop Price Prediction & Smart Advisory",
+  "description": "AI-powered crop price prediction and smart selling advisory system for Indian farmers with ML regression models, mandi comparisons, weather impact analysis, and multilingual voice support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
